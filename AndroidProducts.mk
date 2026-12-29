@@ -15,3 +15,8 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_karin.mk
+
+COMMON_LUNCH_CHOICES := \
+    lineage_karin-cp2a-user \
+    lineage_karin-cp2a-userdebug \
+    lineage_karin-cp2a-eng
